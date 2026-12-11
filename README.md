@@ -1,4 +1,4 @@
-# wp3_data_ecosystem
+# WP3: Data Ecosystem
 
 > **Repository archived: Project completed**
 >
